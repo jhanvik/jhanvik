@@ -34,7 +34,7 @@ Here are some ideas to get you started:
 🌟 Bachelor of Engineering in Computer Engineering from Mumbai University. Graduated in June 2021.
 
 ##  💼 Professional Experience:
-Research / Data Analyst, Kansas Department of Corrections (Aug 2023 - Present) <br>
+Data Scientist, Kansas Department of Corrections (Aug 2023 - Present) <br>
 Data Engineer, The Commons XR (May 2023 – Aug 2023) <br>
 Data Analyst Project, Primary Care IPA (Oct 2022 – Dec 2022) <br>
 Data Analyst, Clocky LLC (Jun 2022 - Aug 2022) <br>
