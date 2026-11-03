@@ -29,9 +29,11 @@ Here are some ideas to get you started:
 [![Tableau Badge](https://img.shields.io/badge/-Tableau-E97627?style=for-the-badge&labelColor=212121&logo=tableau)](https://public.tableau.com/app/profile/jhanvi.minzal.kasundra)
 
 ## Education : 
+🎓 PhD in Business Finance from the [University of the Cumberlands](https://www.ucumberlands.edu/). Anticipated graduation in May 2029. 
+<br>
 🎓 Master of Science (MS) in Data Science from the [University at Buffalo, The State University of NewYork](https://www.buffalo.edu). Graduated in February 2023. 
 <br>
-🌟 Bachelor of Engineering in Computer Engineering from Mumbai University. Graduated in June 2021.
+🎓 Bachelor of Engineering in Computer Engineering from Mumbai University. Graduated in June 2021.
 
 ##  💼 Professional Experience:
 Data Scientist, Kansas Department of Corrections (Aug 2023 - Present) <br>
