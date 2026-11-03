@@ -36,7 +36,9 @@ Here are some ideas to get you started:
 🎓 Bachelor of Engineering in Computer Engineering from Mumbai University. Graduated in June 2021.
 
 ##  💼 Professional Experience:
-Data Scientist, Kansas Department of Corrections (Aug 2023 - Present) <br>
+Consultant Developer, Tech Tammina (Oct 2026 - Present)
+Procurement Analyst (Seasonal), Schindler Elevator Corporation (Jun 2026 - Oct 2026)
+Data Scientist, Kansas Department of Corrections (Aug 2023 - May 2026) <br>
 Data Engineer, The Commons XR (May 2023 – Aug 2023) <br>
 Data Analyst Project, Primary Care IPA (Oct 2022 – Dec 2022) <br>
 Data Analyst, Clocky LLC (Jun 2022 - Aug 2022) <br>
@@ -72,7 +74,7 @@ Publications: Authored a research paper on adaptive recommendation systems publi
 ## **🔍 About Me:**
 Passionate about contributing to Data Science projects.
 Experienced in data analytics, data science, data engineering, business intelligence analytics, and machine learning.
-Outside of tech, I love travelling and exploring new places.
+Outside of tech, I love traveling and exploring new places.
 
 ## **🕵️ Github Profile Stats** 
 </br>
