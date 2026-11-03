@@ -36,8 +36,8 @@ Here are some ideas to get you started:
 🎓 Bachelor of Engineering in Computer Engineering from Mumbai University. Graduated in June 2021.
 
 ##  💼 Professional Experience:
-Consultant Developer, Tech Tammina (Oct 2026 - Present)
-Procurement Analyst (Seasonal), Schindler Elevator Corporation (Jun 2026 - Oct 2026)
+Consultant Developer, Tech Tammina (Oct 2026 - Present) <br>
+Procurement Analyst (Seasonal), Schindler Elevator Corporation (Jun 2026 - Oct 2026) <br>
 Data Scientist, Kansas Department of Corrections (Aug 2023 - May 2026) <br>
 Data Engineer, The Commons XR (May 2023 – Aug 2023) <br>
 Data Analyst Project, Primary Care IPA (Oct 2022 – Dec 2022) <br>
