@@ -44,8 +44,8 @@ I'm looking for roles in **risk and quantitative modeling, data science, and bus
 ## Education
 
 - **PhD in Business (Finance), Executive program**, expected 2029
-- **Master's in Data Science**, University at Buffalo, State University of New York, 2021-2023
-- **Bachelor's in Computer Engineering**, University of Mumbai, 2017-2021
+- **M.S. in Data Science**, University at Buffalo, State University of New York, 2021-2023
+- **B.E. in Computer Engineering**, University of Mumbai, 2017-2021
 
 ## Contact
 
